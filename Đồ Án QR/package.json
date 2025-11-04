@@ -1,0 +1,19 @@
+{
+  "name": "trace-qr-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "seed:run": "ts-node -r tsconfig-paths/register src/seeds/seed.ts"
+  },
+  "dependencies": {
+    "@nestjs/swagger": "^11.2.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "@types/bcrypt": "^5.0.2"
+  }
+}
