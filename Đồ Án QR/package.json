@@ -9,11 +9,17 @@
   },
   "dependencies": {
     "@nestjs/swagger": "^11.2.0",
+    "html5-qrcode": "^2.3.8",
+    "jwt-decode": "^4.0.0",
+    "minio": "^8.0.6",
     "swagger-ui-express": "^5.0.1"
   },
   "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/express": "^5.0.5",
+    "@types/multer": "^2.0.0",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "@types/bcrypt": "^5.0.2"
+    "typescript": "^5.9.3"
   }
 }
